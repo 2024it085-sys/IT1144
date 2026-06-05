@@ -1,0 +1,2 @@
+function great(){
+alert("Hello!");}
